@@ -1,5 +1,4 @@
 def non_winners(races):
-
     #  winners: Can contain at most one winner per race, so at most n elements. 
     winners = set()
     # result: Can contain at most two non-winning drivers per race, so at most 2n elements.
@@ -25,6 +24,18 @@ def non_winners(races):
                 result.add(races[race][j])
 
     return result
+
+### Alternative implementation:
+# def non_winners(races):
+#     all_drivers = set()
+#     winners = set()
+
+#     for podium in races.values():
+#         all_drivers.update(podium)
+#         winners.add(podium[0])
+
+#     return all_drivers - winners
+
 
 # Both time and space complexity would be: O(n)+O(2n)=O(n)
 
